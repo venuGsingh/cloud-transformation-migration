@@ -1,0 +1,27 @@
+[
+  {
+    "id": "WL-101",
+    "name": "Internal-HR-Portal",
+    "business_critical": false,
+    "container_ready": true,
+    "paas_compatible": true,
+    "modernization_budget": false,
+    "dependencies": ["ActiveDirectory"]
+  },
+  {
+    "id": "WL-102",
+    "name": "Core-Payment-Gateway",
+    "business_critical": true,
+    "container_ready": true,
+    "paas_compatible": true,
+    "modernization_budget": true,
+    "dependencies": ["PostgreSQL-Primary", "Redis-Cluster", "HSM-Vault"]
+  },
+  {
+    "id": "WL-103",
+    "name": "Legacy-Reporting-Batch",
+    "business_critical": false,
+    "end_of_life": true,
+    "dependencies": []
+  }
+]
